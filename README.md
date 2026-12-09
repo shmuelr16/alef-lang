@@ -1,5 +1,7 @@
 Alef - A Hebrew Programming Language 🇮🇱
 
+![Platform](https://img.shields.io/badge/Platform-Web-lightgrey)
+
 Alef is a fully functional programming language written entirely in Hebrew. It features a custom Lexer and Parser that run directly in the browser. The language supports variables, conditions, loops, functions, and lists — all using standard Hebrew syntax (including native support for Hebrew punctuation like ״, ׳, and ־).
 
 🔗 **Live Demo:** https://alef-lang.vercel.app
